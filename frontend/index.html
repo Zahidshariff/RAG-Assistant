@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zahid AI RAG Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="top-bar">
+
+        <button onclick="toggleHistory()">
+            📜 History
+        </button>
+
+        <button onclick="clearHistory()">
+            🗑 Clear History
+        </button>
+
+        <button onclick="toggleTheme()">
+            🌙 / ☀️
+        </button>
+
+    </div>
+
+    <div id="historyPanel" class="history-panel">
+
+        <h2>📜 Chat History</h2>
+
+        <div id="historyList"></div>
+
+        <hr>
+
+        <h2>📄 Uploaded PDFs</h2>
+
+        <div id="pdfList"></div>
+
+    </div>
+
+    <div class="container">
+
+        <h1> Smart Document Assistant</h1>
+
+        
+
+        <div class="upload-section">
+
+            <input
+                type="file"
+                id="pdfFile"
+                multiple
+                accept=".pdf">
+
+            <button onclick="uploadPDF()">
+                Upload PDF
+            </button>
+
+        </div>
+
+        <div id="chat-box"></div>
+
+        <div class="input-section">
+
+            <input
+                type="text"
+                id="question"
+                placeholder="Ask anything from uploaded PDFs...">
+
+            <button onclick="askQuestion()">
+                Send
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
